@@ -1,0 +1,46 @@
+[
+    {
+        "id": "1",
+        "tipo": "Matriz",
+        "codEmpresa": "0240",
+        "nomeEmpresa": "K artesanato",
+        "inscricao": "682.177.378-51",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 3,
+        "Rejeitados": 1,
+        "Aceitos": 9
+    },
+    {
+        "id": "2",
+        "tipo": "Filial",
+        "codEmpresa": "0303",
+        "nomeEmpresa": "Energia Solar instalações e manutenção",
+        "inscricao": "06.992.231/0001-05",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 4,
+        "Rejeitados": 0,
+        "Aceitos": 12
+    },
+    {
+        "id": "3",
+        "tipo": "Matriz",
+        "codEmpresa": "0031",
+        "nomeEmpresa": "Confecções KCostura Perdizes S/A",
+        "inscricao": "62.661.718/0002-67",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 3,
+        "Rejeitados": 1,
+        "Aceitos": 7
+    },
+    {
+        "id": "4",
+        "tipo": "Matriz",
+        "codEmpresa": "0042",
+        "nomeEmpresa": "Construção e Demolição S/A",
+        "inscricao": "61.687.004/0001-84",
+        "AguardandoTransmissao": 0,
+        "EmTransmissao": 5,
+        "Rejeitados": 1,
+        "Aceitos": 1
+    }
+]

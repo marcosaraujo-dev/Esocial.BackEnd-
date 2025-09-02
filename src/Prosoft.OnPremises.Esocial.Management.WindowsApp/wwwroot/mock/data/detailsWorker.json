@@ -1,0 +1,648 @@
+[
+    {
+        "name": "Allan Gonçalves dos Santos",
+        "cpf": "223.456.665-25",
+        "codFuncionario": "0012",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "0012",
+                    "matricula": "32042035000180SOC0012",
+                    "vinculo": "Sócio",
+                    "BaseCalculo__INSS_temDiferencaValores": true,
+                    "BaseCalculo_INSSFolha": "7899.00",
+                    "BaseCalculo_INSSeSocial": "7354.14",
+                    "INSS_Descontado": "351.04",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-30",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "7858.37",
+                    "valorRecebimentoESocial": "7858.37",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "1276.09",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "1276.09",
+                    "codigoReceita": "0561",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "06/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "0012",
+                    "matricula": "32042035000180SOC0012",
+                    "vinculo": "Sócio",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "0.00",
+                    "BaseCalculo_FGTSeSocial": "0.00",
+                    "FGTS_Depositado": "0.00",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Candido de Nazareth Filho",
+        "cpf": "222.222.222-22",
+        "codFuncionario": "00102",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "00102",
+                    "matricula": "3204203500018000102",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": true,
+                    "BaseCalculo_INSSFolha": "5000.00",
+                    "BaseCalculo_INSSeSocial": "4900.33",
+                    "INSS_Descontado": "525.90",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-05",
+                    "valorRecebimento_temDiferencaValores": true,
+                    "valorRecebimentoFolha": "2284.51",
+                    "valorRecebimentoESocial": "2025.90",
+                    "valorIRRF_temDiferencaValores": true,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "212.28",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "225.98",
+                    "codigoReceita": "0561",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                },
+                {
+                    "dataPagamento": "2023-06-20",
+                    "valorRecebimento_temDiferencaValores": true,
+                    "valorRecebimentoFolha": "2000.50",
+                    "valorRecebimentoESocial": "2000.00",
+                    "valorIRRF_temDiferencaValores": true,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "12.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "10.98",
+                    "codigoReceita": "0561",
+                    "tipoRecibo": "Adiantamento",
+                    "referencia": "06/2023"
+                },
+                {
+                    "dataPagamento": "2023-06-30",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "3850.12",
+                    "valorRecebimentoESocial": "3850.12",
+                    "valorIRRF_temDiferencaValores": true,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "88.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "89.02",
+                    "codigoReceita": "0561-07",
+                    "tipoRecibo": "Férias",
+                    "referencia": "07/2023"
+                },
+                {
+                    "dataPagamento": "2023-06-15",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "18000.00",
+                    "valorRecebimentoESocial": "18000.00",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "5484.22",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "5484.22",
+                    "codigoReceita": "3562",
+                    "tipoRecibo": "Participação do Lucros",
+                    "referencia": "06/2023"
+                },
+                {
+                    "dataPagamento": "2023-06-06T00:00:00.000Z",
+                    "valorRecebimento_temDiferencaValores": true,
+                    "valorRecebimentoFolha": "2987.25",
+                    "valorRecebimentoESocial": "2154.99",
+                    "valorIRRF_temDiferencaValores": true,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "157.85",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "195.25",
+                    "codigoReceita": "0561-07",
+                    "tipoRecibo": "Férias",
+                    "referencia": "06/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "00102",
+                    "matricula": "3204203500018000102",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": true,
+                    "BaseCalculo_FGTSFolha": "5000.00",
+                    "BaseCalculo_FGTSeSocial": "4900.33",
+                    "FGTS_Depositado": "400.00",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Lucas Gomes Machado",
+        "cpf": "013.111.876-32",
+        "codFuncionario": "00245",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "000245",
+                    "matricula": "3204203500018000245",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "2500.00",
+                    "BaseCalculo_INSSeSocial": "2500.00",
+                    "INSS_Descontado": "205.20",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "1972.00",
+                    "valorRecebimentoESocial": "1972.00",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                },
+                {
+                    "dataPagamento": "2023-06-15",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "800.00",
+                    "valorRecebimentoESocial": "800.00",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "3562",
+                    "tipoRecibo": "Participação do Lucros",
+                    "referencia": "06/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "000245",
+                    "matricula": "3204203500018000245",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "2500.00",
+                    "BaseCalculo_FGTSeSocial": "2500.00",
+                    "FGTS_Depositado": "200.00",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Fernando Luiz da Alcantra",
+        "cpf": "152.123.655-00",
+        "codFuncionario": "00437",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "00437",
+                    "matricula": "3204203500018000437",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "2933.33",
+                    "BaseCalculo_INSSeSocial": "2933.33",
+                    "INSS_Descontado": "255.05",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "2405.33",
+                    "valorRecebimentoESocial": "2405.33",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "22.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "22.00",
+                    "codigoReceita": "0561",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "000437",
+                    "matricula": "3204203500018000437",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "2933.33",
+                    "BaseCalculo_FGTSeSocial": "2933.33",
+                    "FGTS_Depositado": "234.66",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "José Gomes Alcantra",
+        "cpf": "671.152.234-21",
+        "codFuncionario": "00675",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "00675",
+                    "matricula": "3204203500026000675",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "0.00",
+                    "BaseCalculo_INSSeSocial": "0.00",
+                    "INSS_Descontado": "0.00",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "0.00",
+                    "valorRecebimentoESocial": "0.00",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "00675",
+                    "matricula": "3204203500018000675",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "2000.00",
+                    "BaseCalculo_FGTSeSocial": "2000.00",
+                    "FGTS_Depositado": "160.00",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Carolina Gonçalves Dias",
+        "cpf": "123.962.095-00",
+        "codFuncionario": "00312",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "00312",
+                    "matricula": "3204203500042200312",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": true,
+                    "BaseCalculo_INSSFolha": "1500.00",
+                    "BaseCalculo_INSSeSocial": "1700.87",
+                    "INSS_Descontado": "115.20",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "972.00",
+                    "valorRecebimentoESocial": "972.00",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "00312",
+                    "matricula": "3204203500042200312",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": true,
+                    "BaseCalculo_FGTSFolha": "1500.00",
+                    "BaseCalculo_FGTSeSocial": "1587.00",
+                    "FGTS_Depositado": "120.00",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Fernanda Silva",
+        "cpf": "120.367.139-12",
+        "codFuncionario": "00020",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "00020",
+                    "matricula": "3204203500042200020",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "5274.06",
+                    "BaseCalculo_INSSeSocial": "5276.06",
+                    "INSS_Descontado": "564.27",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "4520.20",
+                    "valorRecebimentoESocial": "4520.20",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "00020",
+                    "matricula": "3204203500042200020",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "5274.06",
+                    "BaseCalculo_FGTSeSocial": "5274.06",
+                    "FGTS_Depositado": "421.92",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "José Maria Sylva",
+        "cpf": "097.197.029-74",
+        "codFuncionario": "01101",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "01101",
+                    "matricula": "4875133300018901101",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "1536.01",
+                    "BaseCalculo_INSSeSocial": "1536.01",
+                    "INSS_Descontado": "118.44",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "1008.01",
+                    "valorRecebimentoESocial": "1008.01",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "01101",
+                    "matricula": "4875133300018901101",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "1536.01",
+                    "BaseCalculo_FGTSeSocial": "1536.01",
+                    "FGTS_Depositado": "122.88",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Maria Joaquina Souza",
+        "cpf": "085.047.069-23",
+        "codFuncionario": "13101",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "13101",
+                    "matricula": "0757355800010513101",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "1536.01",
+                    "BaseCalculo_INSSeSocial": "1536.01",
+                    "INSS_Descontado": "118.44",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "1008.01",
+                    "valorRecebimentoESocial": "1008.01",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "13101",
+                    "matricula": "4875133300018901101",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "1536.01",
+                    "BaseCalculo_FGTSeSocial": "1536.01",
+                    "FGTS_Depositado": "122.88",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Maria José Ribeira",
+        "cpf": "338.664.872-07",
+        "codFuncionario": "00051",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "00051",
+                    "matricula": "6266171800018600051",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "2000.00",
+                    "BaseCalculo_INSSeSocial": "2000.00",
+                    "INSS_Descontado": "200.00",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                },
+                {
+                    "codigo": "3101",
+                    "matricula": "62661718000186SOC3101",
+                    "vinculo": "Sócio",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "2406.98",
+                    "BaseCalculo_INSSeSocial": "2406.98",
+                    "INSS_Descontado": "242.88",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "1500.00",
+                    "valorRecebimentoESocial": "1500.00",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "0.00",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "0.00",
+                    "codigoReceita": "",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                },
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "2378.98",
+                    "valorRecebimentoESocial": "2378.98",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "221.04",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "221.04",
+                    "codigoReceita": "0561",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "00051",
+                    "matricula": "6266171800018600051",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "4406.98",
+                    "BaseCalculo_FGTSeSocial": "4406.98",
+                    "FGTS_Depositado": "352.55",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    },
+    {
+        "name": "Joaquim José Moraes",
+        "cpf": "501.133.601-85",
+        "codFuncionario": "00181",
+        "valores": {
+            "INSS": [
+                {
+                    "codigo": "00181",
+                    "matricula": "6266171800018600118",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__INSS_temDiferencaValores": false,
+                    "BaseCalculo_INSSFolha": "5850.00",
+                    "BaseCalculo_INSSeSocial": "5850.00",
+                    "INSS_Descontado": "644.90",
+                    "BaseCalculo_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_13SalarioFolha": "0.00",
+                    "BaseCalculo_13SalarioeSocial": "0.00",
+                    "INSSDescontado_Salario": "0.00"
+                }
+            ],
+            "IRRF": [
+                {
+                    "dataPagamento": "2023-06-06",
+                    "valorRecebimento_temDiferencaValores": false,
+                    "valorRecebimentoFolha": "5205.10",
+                    "valorRecebimentoESocial": "5205.10",
+                    "valorIRRF_temDiferencaValores": false,
+                    "valorIRRF_DescontadoFolha_IRRFFolha": "546.44",
+                    "valorIRRF_DescontadoeSocial_IRRFeSocial": "546.44",
+                    "codigoReceita": "0561",
+                    "tipoRecibo": "Mensal",
+                    "referencia": "05/2023"
+                }
+            ],
+            "FGTS": [
+                {
+                    "codigo": "00181",
+                    "matricula": "6266171800018600118",
+                    "vinculo": "Funcionário",
+                    "BaseCalculo__FGTS_temDiferencaValores": false,
+                    "BaseCalculo_FGTSFolha": "5850.00",
+                    "BaseCalculo_FGTSeSocial": "5850.00",
+                    "FGTS_Depositado": "468.00",
+                    "BaseCalculo_FGTS_13Salario_temDiferencaValores": false,
+                    "BaseCalculo_FGTS13SalarioFolha": "0.00",
+                    "BaseCalculo_FGTS13SalarioeSocial": "0.00",
+                    "FGTS_Depositado_13Salario": "0.00"
+                }
+            ]
+        }
+    }
+]

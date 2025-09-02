@@ -1,0 +1,232 @@
+[
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Matriz de dados LTDA",
+        "codigoEmpresa": "1A2B",
+        "IdTrabalhador": "8756",
+        "NomeTrabalhador": "Allan Gonçalves dos Santos",
+        "CodigoTrabalhador": "0012",
+        "CPFTRabalhador": "223.456.665-25",
+        "INSS": {
+            "Sistema": "351.04",
+            "eSocial": "298.70"
+        },
+        "FGTS": {
+            "Sistema": "671.92",
+            "eSocial": "671.92"
+        },
+        "IRRF": {
+            "Sistema": "1276.09",
+            "eSocial": "1276.09"
+        }
+    },
+    {
+        "NomeEmpresa": "Matriz de dados LTDA",
+        "codigoEmpresa": "1A2B",
+        "IdTrabalhador": "5439",
+        "NomeTrabalhador": "Candido de Nazareth Filho",
+        "CodigoTrabalhador": "00102",
+        "CPFTRabalhador": "223.345.455-15",
+        "INSS": {
+            "Sistema": "525.90",
+            "eSocial": "525.89"
+        },
+        "FGTS": {
+            "Sistema": "400.00",
+            "eSocial": "399.99"
+        },
+        "IRRF": {
+            "Sistema": "312.28",
+            "eSocial": "325.98"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Matriz de dados LTDA",
+        "codigoEmpresa": "1A2B",
+        "IdTrabalhador": "6547",
+        "NomeTrabalhador": "Lucas Gomes Machado",
+        "CodigoTrabalhador": "00245",
+        "CPFTRabalhador": "013.111.876-32",
+        "INSS": {
+            "Sistema": "205.20",
+            "eSocial": "205.20"
+        },
+        "FGTS": {
+            "Sistema": "200.00",
+            "eSocial": "200.00"
+        },
+        "IRRF": {
+            "Sistema": "0.00",
+            "eSocial": "0.00"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Matriz de dados LTDA",
+        "codigoEmpresa": "1A2B",
+        "IdTrabalhador": "7654",
+        "NomeTrabalhador": "Fernando Luiz da Alcantra",
+        "CodigoTrabalhador": "00437",
+        "CPFTRabalhador": "152.123.655-00",
+        "INSS": {
+            "Sistema": "255.05",
+            "eSocial": "255.05"
+        },
+        "IRRF": {
+            "Sistema": "22.00",
+            "eSocial": "22.00"
+        },
+        "FGTS": {
+            "Sistema": "234.66",
+            "eSocial": "234.66"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Filial de dados UM ",
+        "codigoEmpresa": "1A3B",
+        "IdTrabalhador": "7936",
+        "NomeTrabalhador": "José Gomes Alcantra",
+        "CodigoTrabalhador": "00675",
+        "CPFTRabalhador": "671.152.234-21",
+        "INSS": {
+            "Sistema": "0.00",
+            "eSocial": "0.00"
+        },
+        "IRRF": {
+            "Sistema": "0.00",
+            "eSocial": "0.00"
+        },
+        "FGTS": {
+            "Sistema": "160.00",
+            "eSocial": "160.00"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Filial de dados Três",
+        "codigoEmpresa": "1A5B",
+        "IdTrabalhador": "8756",
+        "NomeTrabalhador": "Carolina Gonçalves Dias",
+        "CodigoTrabalhador": "00312",
+        "CPFTRabalhador": "123.962.095-00",
+        "INSS": {
+            "Sistema": "115.20",
+            "eSocial": "145.78"
+        },
+        "IRRF": {
+            "Sistema": "0.00",
+            "eSocial": "0.00"
+        },
+        "FGTS": {
+            "Sistema": "120.00",
+            "eSocial": "120.12"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Filial de dados Três",
+        "codigoEmpresa": "1A5B",
+        "IdTrabalhador": "3476",
+        "NomeTrabalhador": "Fernanda Silva",
+        "CodigoTrabalhador": "00020",
+        "CPFTRabalhador": "120.367.139-12",
+        "INSS": {
+            "Sistema": "564.27",
+            "eSocial": "564.27"
+        },
+        "IRRF": {
+            "Sistema": "365.32",
+            "eSocial": "365.32"
+        },
+        "FGTS": {
+            "Sistema": "421.92",
+            "eSocial": "421.92"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Empresa e Comércio de Produtos LTDA",
+        "codigoEmpresa": "0001",
+        "IdTrabalhador": "",
+        "NomeTrabalhador": "José Maria Sylva",
+        "CodigoTrabalhador": "01101",
+        "CPFTRabalhador": "097.197.029-74",
+        "INSS": {
+            "Sistema": "118.44",
+            "eSocial": "118.44"
+        },
+        "IRRF": {
+            "Sistema": "0.00",
+            "eSocial": "0.00"
+        },
+        "FGTS": {
+            "Sistema": "122.88",
+            "eSocial": "122.88"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Industria e Comércio EIRELLI LTDA",
+        "codigoEmpresa": "0131",
+        "IdTrabalhador": "",
+        "NomeTrabalhador": "Maria Joaquina Souza",
+        "CodigoTrabalhador": "13101",
+        "CPFTRabalhador": "085.047.069-23",
+        "INSS": {
+            "Sistema": "118.44",
+            "eSocial": "118.44"
+        },
+        "IRRF": {
+            "Sistema": "0.00",
+            "eSocial": "0.00"
+        },
+        "FGTS": {
+            "Sistema": "122.88",
+            "eSocial": "122.88"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Produtor Rural Atibaia",
+        "codigoEmpresa": "0005",
+        "IdTrabalhador": "",
+        "NomeTrabalhador": "Maria José Ribeira",
+        "CodigoTrabalhador": "00051",
+        "CPFTRabalhador": "338.664.872-07",
+        "INSS": {
+            "Sistema": "442.88",
+            "eSocial": "442.88"
+        },
+        "IRRF": {
+            "Sistema": "221.04",
+            "eSocial": "221.04"
+        },
+        "FGTS": {
+            "Sistema": "352.55",
+            "eSocial": "352.55"
+        }
+    },
+    {
+        "IdentificadorEmpresa": "ERTUIYU53467JHV",
+        "NomeEmpresa": "Confecções KCostura Perdizes S/A ",
+        "codigoEmpresa": "0018",
+        "IdTrabalhador": "",
+        "NomeTrabalhador": "Joaquim José Moraes",
+        "CodigoTrabalhador": "00181",
+        "CPFTRabalhador": "501.133.601-85",
+        "INSS": {
+            "Sistema": "644.90",
+            "eSocial": "644.90"
+        },
+        "IRRF": {
+            "Sistema": "546.44",
+            "eSocial": "546.44"
+        },
+        "FGTS": {
+            "Sistema": "468.00",
+            "eSocial": "468.00"
+        }
+    }
+]

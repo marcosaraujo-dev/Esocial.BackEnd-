@@ -1,0 +1,41 @@
+{
+    "id": "1",
+    "codCompany": "0012",
+    "name": "Empresa 01",
+    "valores": {
+        "Matriz": {
+            "Nome": "0240-Destaque Park Servs de estabelecimento LTDA-ME",
+            "valorSistema": "1030.21",
+            "temDiferencaValores": false,
+            "valoresContribuicoes": [
+                {
+                    "tipoContribuicao": "Contribuinte Individual",
+                    "valorSistema": "475.82",
+                    "temDiferencaValores": false
+                },
+                {
+                    "tipoContribuicao": "Empregados",
+                    "valorSistema": "584.39",
+                    "temDiferencaValores": false
+                }
+            ]
+        },
+        "Filial": {
+            "Nome": "0303-Destaque Park Servs de estabelecimento LTDA-ME",
+            "valorSistema": "638.00",
+            "temDiferencaValores": false,
+            "valoresContribuicoes": [
+                {
+                    "tipoContribuicao": "Contribuinte Individual",
+                    "valorSistema": "312.07",
+                    "temDiferencaValores": false
+                },
+                {
+                    "tipoContribuicao": "Empregados",
+                    "valorSistema": "325.93",
+                    "temDiferencaValores": false
+                }
+            ]
+        }
+    }
+}

@@ -1,0 +1,157 @@
+[
+    {
+        "id": "1",
+        "codCompany": "1A2B",
+        "name": "Matriz de dados LTDA",
+        "Inscrição": "32.042.035/0001-80",
+        "alert": false,
+        "branch": [
+            {
+                "id": "101",
+                "codCompany": "1A3B",
+                "name": "Filial de dados UM ",
+                "Inscrição": "32.042.035/0002-60",
+                "alert": true
+            },
+            {
+                "id": "102",
+                "codCompany": "1A4B",
+                "name": "Filial de dados DOIS ",
+                "Inscrição": "32.042.035/0003-41",
+                "alert": false
+            },
+            {
+                "id": "103",
+                "codCompany": "1A5B",
+                "name": "Filial de dados Três ",
+                "Inscrição": "32.042.035/0004-22",
+                "alert": false
+            },
+            {
+                "id": "104",
+                "codCompany": "1A6B",
+                "name": "Filial de dados quatro ",
+                "Inscrição": "32.042.035/0005-03",
+                "alert": false
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "codCompany": "0001",
+        "name": "Empresa e Comércio de Produtos LTDA",
+        "Inscrição": "48.751.333/0001-89",
+        "alert": true,
+        "branch": [
+            {
+                "id": "121",
+                "codCompany": "0010",
+                "name": "Empresa e Comércio de Produtos Mooca LTDA ",
+                "Inscrição": "48.751.333/0002-60",
+                "alert": true
+            },
+            {
+                "id": "122",
+                "codCompany": "2021",
+                "name": "Empresa e Comércio de Produtos Guarulhos LTDA ",
+                "Inscrição": "48.751.333/0003-40",
+                "alert": true
+            },
+            {
+                "id": "123",
+                "codCompany": "2102",
+                "name": "Empresa e Comércio de Produtos RJ LTDA ",
+                "Inscrição": "48.751.333/0004-21",
+                "alert": true
+            },
+            {
+                "id": "124",
+                "codCompany": "2308",
+                "name": "Empresa e Comércio de Produtos Bahia LTDA ",
+                "Inscrição": "48.751.333/0005-02",
+                "alert": true
+            }
+        ]
+    },
+    {
+        "id": "3",
+        "codCompany": "0131",
+        "name": "Industria e Comércio EIRELLI LTDA",
+        "Inscrição": "07.573.558/0001-05",
+        "alert": false,
+        "branch": []
+    },
+    {
+        "id": "4",
+        "codCompany": "0005",
+        "name": "Produtor Rural Atibaia",
+        "Inscrição": "665.921.845-90",
+        "alert": false,
+        "branch": [
+            {
+                "id": "401",
+                "codCompany": "0006",
+                "name": "Produtor Rural Bragança Paulista ",
+                "Inscrição": "665.921.845-90",
+                "CAEPF": "665.921.845.001-02",
+                "alert": false
+            }
+        ]
+    },
+    {
+        "id": "5",
+        "codCompany": "0015",
+        "name": "Confecções KCostura LTDA",
+        "Inscrição": "62.661.718/0001-86",
+        "alert": true,
+        "branch": [
+            {
+                "id": "505",
+                "codCompany": "0018",
+                " name": "Confecções KCostura Perdizes S/A ",
+                "Inscrição": "62.661.718/0002-67",
+                "alert": false
+            }
+        ]
+    },
+    {
+        "id": "6",
+        "codCompany": "0061",
+        "name": "Construção e Demolição S/A ",
+        "Inscrição": "61.687.004/0001-84",
+        "alert": true,
+        "branch": []
+    },
+    {
+        "id": "7",
+        "codCompany": "0717",
+        "name": "Comércio de Sorvetes",
+        "Inscrição": "16.446.926/0001-45",
+        "alert": true,
+        "branch": []
+    },
+    {
+        "id": "8",
+        "codCompany": "KA84",
+        "name": "K artesanato ",
+        "Inscrição": "682.177.378-51",
+        "alert": true,
+        "branch": []
+    },
+    {
+        "id": "9",
+        "codCompany": "0197",
+        "name": "Confeitaria e Lanches da Tia Maria",
+        "Inscrição": "862.444.591-48",
+        "alert": true,
+        "branch": []
+    },
+    {
+        "id": "10",
+        "codCompany": "0701",
+        "name": "Energia Solar instalações e manutenção ",
+        "Inscrição": "06.992.231/0001-05",
+        "alert": true,
+        "branch": []
+    }
+]

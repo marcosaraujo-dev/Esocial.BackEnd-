@@ -1,0 +1,30 @@
+[
+    {
+        "id": "1",
+        "tipo": "Matriz",
+        "codEmpresa": "KA84",
+        "nomeEmpresa": "K artesanato",
+        "inscricao": "682.177.378-51"
+    },
+    {
+        "id": "2",
+        "tipo": "Filial",
+        "codEmpresa": "0701",
+        "nomeEmpresa": "Energia Solar instalações e manutenção",
+        "inscricao": "06.992.231/0001-05"
+    },
+    {
+        "id": "3",
+        "tipo": "Matriz",
+        "codEmpresa": "0061",
+        "nomeEmpresa": "Confecções KCostura Perdizes S/A ",
+        "inscricao": "62.661.718/0002-67"
+    },
+    {
+        "id": "4",
+        "tipo": "Matriz",
+        "codEmpresa": "0042",
+        "nomeEmpresa": "Construção e Demolição S/A",
+        "inscricao": "61.687.004/0001-84"
+    }
+]

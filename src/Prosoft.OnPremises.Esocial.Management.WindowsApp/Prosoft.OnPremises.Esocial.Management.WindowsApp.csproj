@@ -1,0 +1,75 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+	<OutputType>WinExe</OutputType>
+	<TargetFramework>net48</TargetFramework>
+	<UseWindowsForms>true</UseWindowsForms>
+	<ApplicationIcon>icon.ico</ApplicationIcon>
+	<AssemblyTitle>Prosoft Gestão eSocial </AssemblyTitle>
+	<AssemblyDescription>Sistema desktop que hospeda API e React do Gestão eSocial</AssemblyDescription>
+	<AssemblyCompany>Prosoft</AssemblyCompany>
+	<AssemblyProduct>Prosoft Gestão eSocial</AssemblyProduct>
+	<AssemblyCopyright>Copyright © Prosoft 2025</AssemblyCopyright>
+	<AssemblyVersion>1.0.0.0</AssemblyVersion>
+	<FileVersion>1.0.0.0</FileVersion>
+	<PlatformTarget>x64</PlatformTarget>
+  </PropertyGroup>
+
+	<ItemGroup>
+		<!-- WebView2 para carregar React -->
+		<PackageReference Include="Microsoft.IdentityModel.Tokens" Version="8.13.1" />
+		<PackageReference Include="Microsoft.Web.WebView2" Version="1.0.2478.35" />
+		
+		<!-- ASP.NET Core 2.2 - VERSÕES CONSISTENTES para .NET Framework 4.8 -->
+		<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="2.1.30" />
+		<PackageReference Include="Microsoft.AspNetCore.Hosting" Version="2.1.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.1.38" />
+		<PackageReference Include="Microsoft.AspNetCore.Mvc.Formatters.Json" Version="2.1.18" />
+		<PackageReference Include="Microsoft.AspNetCore.Routing" Version="2.1.1" />
+		<PackageReference Include="Microsoft.AspNetCore.Server.Kestrel" Version="2.1.3" />
+		<PackageReference Include="Microsoft.AspNetCore.StaticFiles" Version="2.1.1" />
+		<PackageReference Include="Microsoft.AspNetCore.SignalR" Version="1.0.4" />
+
+		<!-- ASP.NET Core Hosting -->
+		<PackageReference Include="Microsoft.Extensions.Hosting" Version="3.1.1" />
+		<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="3.1.1" />
+		<PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="8.0.0" />
+		<PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.13.1" />
+
+		<!-- logs -->
+		<PackageReference Include="log4net" Version="3.2.0" />
+		<PackageReference Include="Serilog" Version="4.0.2" />
+		<PackageReference Include="Serilog.Extensions.Hosting" Version="3.1.0" />
+		<PackageReference Include="Serilog.Sinks.File" Version="6.0.0" />
+
+
+		 <!-- Dependências adicionais -->
+		<PackageReference Include="System.Net.Http" Version="4.3.4" />
+		<PackageReference Include="Newtonsoft.Json" Version="12.0.3" />
+		<ProjectReference Include="..\Prosoft.OnPremises.Esocial.Management.Domain\Prosoft.OnPremises.Esocial.Management.Domain.csproj" />
+		<ProjectReference Include="..\Prosoft.OnPremises.Esocial.Management.Infra.ApiGateway\Prosoft.OnPremises.Esocial.Management.Infra.ApiGateway.csproj" />
+		<Reference Include="System.Configuration" />
+		<Reference Include="System.IO.Compression" />
+		<PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
+		
+
+		<!-- Windows Forms -->
+		<Reference Include="System.Windows.Forms" />
+		<Reference Include="System.Drawing" />
+		<Reference Include="System.Net.Http" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Copiar wwwroot e arquivos de configuração para saída -->
+		<None Update="wwwroot\**\*">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="appsettings.json">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+		<None Update="icon.ico">
+			<CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+</Project>

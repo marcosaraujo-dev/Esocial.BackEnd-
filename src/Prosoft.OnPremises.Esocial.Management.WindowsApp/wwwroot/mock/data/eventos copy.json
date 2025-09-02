@@ -1,0 +1,52 @@
+{
+    "EventosTabela": [
+        {
+            "codigo": "S-1000",
+            "descricao": "Empregador/Contribuinte"
+        },
+        {
+            "codigo": "S-1005",
+            "descricao": "Estabelecimentos"
+        }
+    ],
+    "EventosPeriodicos": [
+        {
+            "codigo": "S-1200",
+            "descricao": "Remuneração de trabalhador vinculado ao RGPS"
+        },
+        {
+            "codigo": "S-1210",
+            "descricao": "Pagamentos de Rendimentos do Trabalho"
+        },
+        {
+            "codigo": "S-1280",
+            "descricao": "Informações Complementares aos Eventos Periódicos"
+        },
+        {
+            "codigo": "S-1298",
+            "descricao": "Reabertura dos Eventos Periódicos"
+        },
+        {
+            "codigo": "S-1299",
+            "descricao": "Fechamento dos Eventos Periódicos"
+        },
+        {
+            "codigo": "S-1260",
+            "descricao": "Comercialização da Produção Rural Pessoa Física"
+        },
+        {
+            "codigo": "S-3000",
+            "descricao": "Admin do sistema"
+        }
+    ],
+    "EventosNaoPeriódicos": [
+        {
+            "codigo": "S-2190",
+            "descricao": "Admissão de Trabalhador - Registro Preliminar"
+        },
+        {
+            "codigo": "S-2200",
+            "descricao": "Cadastramento Inicial do Vínculo e Admissão/Ingresso de Trabalhador"
+        }
+    ]
+}

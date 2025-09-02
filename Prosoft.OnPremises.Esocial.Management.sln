@@ -1,0 +1,79 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{A61D410C-749F-4C24-9228-8961C910ED2B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{BAA1B934-4A4F-48F9-B7DA-9090079A6051}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03-Application", "03-Application", "{B3C89452-ADB6-40E2-A78C-18BC549CA7F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prosoft.OnPremises.Esocial.Management.Application.Contracts", "src\Prosoft.OnPremises.Esocial.Management.Application.Contracts\Prosoft.OnPremises.Esocial.Management.Application.Contracts.csproj", "{5C9E75CB-15E3-4B2D-BC88-47CD3A1BD3A5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prosoft.OnPremises.Esocial.Management.Application", "src\Prosoft.OnPremises.Esocial.Management.Application\Prosoft.OnPremises.Esocial.Management.Application.csproj", "{313A86C5-F1D5-476C-8EF7-A4460073256C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04-Domain", "04-Domain", "{F229490F-2C4E-4F09-AF6B-F555D6E0C575}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01-WindowsForms", "01-WindowsForms", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "05-Infra", "05-Infra", "{0475ECAB-0E93-428A-B42C-87396C5DA89C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prosoft.OnPremises.Esocial.Management.WindowsApp", "src\Prosoft.OnPremises.Esocial.Management.WindowsApp\Prosoft.OnPremises.Esocial.Management.WindowsApp.csproj", "{5C7804E2-F8B9-54CB-EE0E-DA0F53AB8F46}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prosoft.OnPremises.Esocial.Management.Domain", "src\Prosoft.OnPremises.Esocial.Management.Domain\Prosoft.OnPremises.Esocial.Management.Domain.csproj", "{662EA2A6-9452-4A9A-87F3-7C611CF83E93}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prosoft.OnPremises.Esocial.Management.Domain.Contracts", "src\Prosoft.OnPremises.Esocial.Management.Domain.Contracts\Prosoft.OnPremises.Esocial.Management.Domain.Contracts.csproj", "{C57EE814-14FE-416C-B26B-20D8C2CB4334}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Prosoft.OnPremises.Esocial.Management.Infra.ApiGateway", "src\Prosoft.OnPremises.Esocial.Management.Infra.ApiGateway\Prosoft.OnPremises.Esocial.Management.Infra.ApiGateway.csproj", "{B2CF7963-0BDD-403F-96D7-09E875D1A6F7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C9E75CB-15E3-4B2D-BC88-47CD3A1BD3A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C9E75CB-15E3-4B2D-BC88-47CD3A1BD3A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C9E75CB-15E3-4B2D-BC88-47CD3A1BD3A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C9E75CB-15E3-4B2D-BC88-47CD3A1BD3A5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{313A86C5-F1D5-476C-8EF7-A4460073256C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{313A86C5-F1D5-476C-8EF7-A4460073256C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{313A86C5-F1D5-476C-8EF7-A4460073256C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{313A86C5-F1D5-476C-8EF7-A4460073256C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C7804E2-F8B9-54CB-EE0E-DA0F53AB8F46}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C7804E2-F8B9-54CB-EE0E-DA0F53AB8F46}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C7804E2-F8B9-54CB-EE0E-DA0F53AB8F46}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C7804E2-F8B9-54CB-EE0E-DA0F53AB8F46}.Release|Any CPU.Build.0 = Release|Any CPU
+		{662EA2A6-9452-4A9A-87F3-7C611CF83E93}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{662EA2A6-9452-4A9A-87F3-7C611CF83E93}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{662EA2A6-9452-4A9A-87F3-7C611CF83E93}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{662EA2A6-9452-4A9A-87F3-7C611CF83E93}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C57EE814-14FE-416C-B26B-20D8C2CB4334}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C57EE814-14FE-416C-B26B-20D8C2CB4334}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C57EE814-14FE-416C-B26B-20D8C2CB4334}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C57EE814-14FE-416C-B26B-20D8C2CB4334}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2CF7963-0BDD-403F-96D7-09E875D1A6F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2CF7963-0BDD-403F-96D7-09E875D1A6F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2CF7963-0BDD-403F-96D7-09E875D1A6F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2CF7963-0BDD-403F-96D7-09E875D1A6F7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B3C89452-ADB6-40E2-A78C-18BC549CA7F4} = {A61D410C-749F-4C24-9228-8961C910ED2B}
+		{5C9E75CB-15E3-4B2D-BC88-47CD3A1BD3A5} = {B3C89452-ADB6-40E2-A78C-18BC549CA7F4}
+		{313A86C5-F1D5-476C-8EF7-A4460073256C} = {B3C89452-ADB6-40E2-A78C-18BC549CA7F4}
+		{F229490F-2C4E-4F09-AF6B-F555D6E0C575} = {A61D410C-749F-4C24-9228-8961C910ED2B}
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {A61D410C-749F-4C24-9228-8961C910ED2B}
+		{0475ECAB-0E93-428A-B42C-87396C5DA89C} = {A61D410C-749F-4C24-9228-8961C910ED2B}
+		{5C7804E2-F8B9-54CB-EE0E-DA0F53AB8F46} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{662EA2A6-9452-4A9A-87F3-7C611CF83E93} = {F229490F-2C4E-4F09-AF6B-F555D6E0C575}
+		{C57EE814-14FE-416C-B26B-20D8C2CB4334} = {F229490F-2C4E-4F09-AF6B-F555D6E0C575}
+		{B2CF7963-0BDD-403F-96D7-09E875D1A6F7} = {0475ECAB-0E93-428A-B42C-87396C5DA89C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C403FEE6-206E-48FD-A9CD-B691AF083B64}
+	EndGlobalSection
+EndGlobal

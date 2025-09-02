@@ -1,0 +1,26 @@
+[
+    {
+        "description": "Aguardando Transmissão",
+        "color": "black",
+        "colorHexadecimal": "#e9ecef",
+        "count": "04"
+    },
+    {
+        "description": "Em Transmissão",
+        "color": "orange",
+        "colorHexadecimal": "#feddc7",
+        "count": "09"
+    },
+    {
+        "description": "Rejeitados",
+        "color": "red",
+        "colorHexadecimal": "#ffaca7",
+        "count": "08"
+    },
+    {
+        "description": "Aceitos",
+        "color": "green",
+        "colorHexadecimal": "#caf1d8",
+        "count": "04"
+    }
+]

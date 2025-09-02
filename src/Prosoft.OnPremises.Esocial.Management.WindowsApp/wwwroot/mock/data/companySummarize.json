@@ -1,0 +1,69 @@
+[
+    {
+        "id": "1",
+        "codCompany": "0012",
+        "name": "Empresa 01",
+        "valores": {
+            "INSS": [
+                {
+                    "tipoContribuicao": "Segurado",
+                    "valorSistema": "133.32",
+                    "valorESocial": "133.32",
+                    "temDiferencaValores": false
+                },
+                {
+                    "tipoContribuicao": "Contribuinte Individual",
+                    "valorSistema": "108.17",
+                    "valorESocial": "108.17",
+                    "temDiferencaValores": false
+                },
+                {
+                    "tipoContribuicao": "Empregados",
+                    "valorSistema": "25.15",
+                    "valorESocial": "25.15",
+                    "temDiferencaValores": false
+                }
+            ],
+            "IRRF": [
+                {
+                    "tipoContribuicao": "Segurado",
+                    "valorSistema": "1133.32",
+                    "valorESocial": "1130.32",
+                    "temDiferencaValores": true
+                },
+                {
+                    "tipoContribuicao": "Contribuinte Individual",
+                    "valorSistema": "933.32",
+                    "valorESocial": "930.32",
+                    "temDiferencaValores": true
+                },
+                {
+                    "tipoContribuicao": "Empregados",
+                    "valorSistema": "200.00",
+                    "valorESocial": "200.00",
+                    "temDiferencaValores": false
+                }
+            ],
+            "FGTS": [
+                {
+                    "tipoContribuicao": "Segurado",
+                    "valorSistema": "1100.00",
+                    "valorESocial": "1100.00",
+                    "temDiferencaValores": false
+                },
+                {
+                    "tipoContribuicao": "Contribuinte Individual",
+                    "valorSistema": "1000.00",
+                    "valorESocial": "1000.00",
+                    "temDiferencaValores": true
+                },
+                {
+                    "tipoContribuicao": "Empregados",
+                    "valorSistema": "100.00",
+                    "valorESocial": "100.00",
+                    "temDiferencaValores": false
+                }
+            ]
+        }
+    }
+]

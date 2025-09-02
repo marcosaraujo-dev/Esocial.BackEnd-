@@ -1,0 +1,101 @@
+[
+    {
+        "tipo": "EventosTabela",
+        "codigo": "S-1000",
+        "descricao": "Empregador/Contribuinte",
+        "AguardandoTransmissao": 0,
+        "EmTransmissao": 1,
+        "Rejeitados": 0,
+        "Aceitos": 4
+    },
+    {
+        "tipo": "EventosTabela",
+        "codigo": "S-1005",
+        "descricao": "Estabelecimentos",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 2,
+        "Rejeitados": 0,
+        "Aceitos": 7
+    },
+    {
+        "tipo": "EventosPeriodicos",
+        "codigo": "S-1200",
+        "descricao": "Remuneração de trabalhador vinculado ao RGPS",
+        "AguardandoTransmissao": 1,
+        "EmTransmissao": 3,
+        "Rejeitados": 0,
+        "Aceitos": 0
+    },
+    {
+        "tipo": "EventosPeriodicos",
+        "codigo": "S-1210",
+        "descricao": "Pagamentos de Rendimentos do Trabalho",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 0,
+        "Rejeitados": 1,
+        "Aceitos": 8
+    },
+    {
+        "tipo": "EventosPeriodicos",
+        "codigo": "S-1280",
+        "descricao": "Informações Complementares aos Eventos Periódicos",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 3,
+        "Rejeitados": 1,
+        "Aceitos": 9
+    },
+    {
+        "tipo": "EventosPeriodicos",
+        "codigo": "S-1298",
+        "descricao": "Reabertura dos Eventos Periódicos",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 3,
+        "Rejeitados": 1,
+        "Aceitos": 9
+    },
+    {
+        "tipo": "EventosPeriodicos",
+        "codigo": "S-1299",
+        "descricao": "Fechamento dos Eventos Periódicos",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 3,
+        "Rejeitados": 1,
+        "Aceitos": 9
+    },
+    {
+        "tipo": "EventosPeriodicos",
+        "codigo": "S-1260",
+        "descricao": "Comercialização da Produção Rural Pessoa Física",
+        "AguardandoTransmissao": 2,
+        "EmTransmissao": 3,
+        "Rejeitados": 1,
+        "Aceitos": 0
+    },
+    {
+        "tipo": "EventosPeriodicos",
+        "codigo": "S-3000",
+        "descricao": "Admin do sistema",
+        "AguardandoTransmissao": 5,
+        "EmTransmissao": 0,
+        "Rejeitados": 1,
+        "Aceitos": 3
+    },
+    {
+        "tipo": "EventosNaoPeriódicos",
+        "codigo": "S-2190",
+        "descricao": "Admissão de Trabalhador - Registro Preliminar",
+        "AguardandoTransmissao": 0,
+        "EmTransmissao": 2,
+        "Rejeitados": 0,
+        "Aceitos": 5
+    },
+    {
+        "tipo": "EventosNaoPeriódicos",
+        "codigo": "S-2200",
+        "descricao": "Cadastramento Inicial do Vínculo e Admissão/Ingresso de Trabalhador",
+        "AguardandoTransmissao": 1,
+        "EmTransmissao": 3,
+        "Rejeitados": 0,
+        "Aceitos": 9
+    }
+]

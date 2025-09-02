@@ -1,0 +1,90 @@
+{
+    "id": "1",
+    "codCompany": "0012",
+    "name": "Empresa 01",
+    "valores": {
+        "INSS": {
+            "Segurado": {
+                "valorSistema": "1668.21",
+                "valorESocial": "1668.21",
+                "temDiferencaValores": false,
+                "valoresContribuicoes": [
+                    {
+                        "tipoContribuicao": "Contribuinte Individual",
+                        "valorSistema": "825.82",
+                        "valorESocial": "825.82",
+                        "temDiferencaValores": false
+                    },
+                    {
+                        "tipoContribuicao": "Empregados",
+                        "valorSistema": "842.39",
+                        "valorESocial": "842.39",
+                        "temDiferencaValores": false
+                    }
+                ]
+            },
+            "ContribuicaoEmpresa": {
+                "valorSistema": "3867.69",
+                "valorESocial": "3849.79",
+                "temDiferencaValores": true,
+                "valoresContribuicoes": [
+                    {
+                        "tipoContribuicao": "Contribuinte Individual",
+                        "valorSistema": "2000.00",
+                        "valorESocial": "2000.00",
+                        "temDiferencaValores": false
+                    },
+                    {
+                        "tipoContribuicao": "Empregados",
+                        "valorSistema": "1697.90",
+                        "valorESocial": "1680.00",
+                        "temDiferencaValores": true
+                    },
+                    {
+                        "tipoContribuicao": "Acidente Trabalho",
+                        "valorSistema": "169.79",
+                        "valorESocial": "169.79",
+                        "temDiferencaValores": false
+                    }
+                ]
+            },
+            "Terceiros": {
+                "valorSistema": "492.39",
+                "valorESocial": "492.39",
+                "temDiferencaValores": false,
+                "valoresContribuicoes": [
+                    {
+                        "tipoContribuicao": "0001 - Salário Educação",
+                        "valorSistema": "212.24",
+                        "valorESocial": "212.24",
+                        "temDiferencaValores": false
+                    },
+                    {
+                        "tipoContribuicao": "0002 - Incra",
+                        "valorSistema": "16.98",
+                        "valorESocial": "16.98",
+                        "temDiferencaValores": false
+                    },
+                    {
+                        "tipoContribuicao": "0016 - SENAC",
+                        "valorSistema": "84.89",
+                        "valorESocial": "84.89",
+                        "temDiferencaValores": false
+                    },
+                    {
+                        "tipoContribuicao": "0032 - SESC",
+                        "valorSistema": "127.34",
+                        "valorESocial": "127.34",
+                        "temDiferencaValores": false
+                    },
+                    {
+                        "tipoContribuicao": "0064 - Sebrae",
+                        "valorSistema": "50.94",
+                        "valorESocial": "50.94",
+                        "temDiferencaValores": false
+                    }
+                ]
+            }
+        }
+    }
+}

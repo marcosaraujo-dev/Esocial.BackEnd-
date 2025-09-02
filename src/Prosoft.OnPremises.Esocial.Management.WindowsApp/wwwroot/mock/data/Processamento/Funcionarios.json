@@ -1,0 +1,27 @@
+[
+    {
+        "codFuncionario": "00234",
+        "nomeFuncionario": "Fernanda Gomes",
+        "CPF": "904.207.130-34"
+    },
+    {
+        "codFuncionario": "00675",
+        "nomeFuncionario": "Jessica Mendes",
+        "CPF": "209.510.920-14"
+    },
+    {
+        "codFuncionario": "00987",
+        "nomeFuncionario": "Fabio Fernandes",
+        "CPF": "150.825.540-77"
+    },
+    {
+        "codFuncionario": "00564",
+        "nomeFuncionario": "Beatriz Fonseca",
+        "CPF": "819.941.930-00"
+    },
+    {
+        "codFuncionario": "00498",
+        "nomeFuncionario": "Felipe Pereira",
+        "CPF": "516.240.450-06"
+    }
+]
