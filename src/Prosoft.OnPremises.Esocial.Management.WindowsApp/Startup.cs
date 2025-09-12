@@ -1,41 +1,84 @@
 ﻿using Microsoft.AspNetCore.Builder;
+using Microsoft.AspNetCore.Hosting;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+using System.IO;
+using System.Diagnostics;
 
 namespace Prosoft.OnPremises.Esocial.Management.WindowsApp
 {
     public class Startup
     {
+        public IConfiguration Configuration { get; }
+        public IHostingEnvironment Environment { get; }
+
+        public Startup(IConfiguration configuration, IHostingEnvironment environment)
+        {
+            Configuration = configuration;
+            Environment = environment;
+        }
+
         public void ConfigureServices(IServiceCollection services)
         {
-
-            services.AddRouting();
+            // Configurar MVC Core com JSON formatters
             services.AddMvcCore()
                 .AddJsonFormatters()
                 .AddFormatterMappings();
+
+            // Configurar roteamento
+            services.AddRouting();
+
+            // Registrar configuração
+            services.AddSingleton(Configuration);
         }
 
-        public void Configure(IApplicationBuilder app)
+        public void Configure(IApplicationBuilder app, IHostingEnvironment env)
         {
+            // Configurar arquivos padrão (index.html)
             app.UseDefaultFiles();
+
+            // Servir arquivos estáticos (React)
             app.UseStaticFiles();
+
+            // Configurar MVC
             app.UseMvc();
 
-            var applicationLifetime = app.ApplicationServices.GetRequiredService<Microsoft.AspNetCore.Hosting.IApplicationLifetime>();
+            // Log de inicialização
+            LogStartupInfo(env);
+        }
 
-            applicationLifetime.ApplicationStopping.Register(() =>
+        private void LogStartupInfo(IHostingEnvironment env)
+        {
+            try
             {
-                System.Diagnostics.Debug.WriteLine("🛑 ASP.NET Core ApplicationStopping event triggered");
-            });
+                var appName = Configuration["ApplicationSettings:Title"] ?? "Prosoft Gestão eSocial";
+                var appVersion = Configuration["ApplicationSettings:Version"] ?? "1.0.0";
 
-            applicationLifetime.ApplicationStopped.Register(() =>
+                Debug.WriteLine("=".PadRight(60, '='));
+                Debug.WriteLine($"Aplicação: {appName}");
+                Debug.WriteLine($"Versão: {appVersion}");
+                Debug.WriteLine($"Ambiente: {env.EnvironmentName}");
+                Debug.WriteLine($"Content Root: {env.ContentRootPath}");
+                Debug.WriteLine("=".PadRight(60, '='));
+
+                // Verificar arquivos críticos
+                var wwwrootPath = Path.Combine(env.ContentRootPath, "wwwroot");
+                var indexPath = Path.Combine(wwwrootPath, "index.html");
+
+                if (File.Exists(indexPath))
+                {
+                    Debug.WriteLine($"index.html encontrado: {new FileInfo(indexPath).Length} bytes");
+                }
+                else
+                {
+                    Debug.WriteLine("AVISO: index.html não encontrado!");
+                }
+            }
+            catch (Exception ex)
             {
-                System.Diagnostics.Debug.WriteLine("✅ ASP.NET Core ApplicationStopped event triggered");
-            });
+                Debug.WriteLine($"Erro ao exibir informações de startup: {ex.Message}");
+            }
         }
     }
 }
